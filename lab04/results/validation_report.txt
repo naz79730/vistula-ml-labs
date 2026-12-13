@@ -1,0 +1,23 @@
+rows 48842, columns 15
+age: type int64 ok=True missing=0
+workclass: type category ok=True missing=2799
+fnlwgt: type int64 ok=True missing=0
+education: type category ok=True missing=0
+education-num: type int64 ok=True missing=0
+marital-status: type category ok=True missing=0
+occupation: type category ok=True missing=2809
+relationship: type category ok=True missing=0
+race: type category ok=True missing=0
+sex: type category ok=True missing=0
+capital-gain: type int64 ok=True missing=0
+capital-loss: type int64 ok=True missing=0
+hours-per-week: type int64 ok=True missing=0
+native-country: type category ok=True missing=857
+class: type category ok=True missing=0
+range age [17,90]: 0 violations
+range hours-per-week [1,99]: 0 violations
+range capital-gain [0,99999]: 0 violations
+range capital-loss [0,4356]: 0 violations
+exact duplicate rows: 52
+duplicate feature groups with conflicting labels: 5
+50 random rows, impossible values: 0

@@ -1,0 +1,17 @@
+dataset: adult (OpenML 1590), version 2
+seed: 42
+test_size: 0.3
+clip_quantiles:
+- 0.01
+- 0.99
+derived_features:
+- capital_net
+- hours_per_age
+duplicates_removed_from_train: 24
+train_shape:
+- 34165
+- 107
+test_shape:
+- 14653
+- 107
+sha256: 7700178fde70f788166755ef5d2a3befd63b1e1db500cc4670bba77fa6367beb
