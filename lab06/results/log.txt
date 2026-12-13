@@ -1,0 +1,126 @@
+STAGE:2026-12-13 01:14:18 70737:16173133 ActivityProfilerController.cpp:314] Completed Stage: Warm Up
+STAGE:2026-12-13 01:14:39 70737:16173133 ActivityProfilerController.cpp:320] Completed Stage: Collection
+STAGE:2026-12-13 01:14:39 70737:16173133 ActivityProfilerController.cpp:324] Completed Stage: Post Processing
+2026/12/13 01:19:23 INFO mlflow.tracking.fluent: Experiment with name 'lab06' does not exist. Creating a new experiment.
+           part   seconds    percent
+0  data_loading  4.234845  24.398966
+1       forward  3.582786  20.642142
+2      backward  9.330076  53.755026
+3     optimizer  0.208951   1.203867
+workers0 {'epoch': 1, 'loss': 0.5294914484891025, 'val_acc': 0.8478}
+workers1 {'epoch': 1, 'loss': 0.5294914484891025, 'val_acc': 0.8478}
+workers2 {'epoch': 1, 'loss': 0.5294914484891025, 'val_acc': 0.8478}
+workers4 {'epoch': 1, 'loss': 0.5294914484891025, 'val_acc': 0.8478}
+workers8 {'epoch': 1, 'loss': 0.5294914484891025, 'val_acc': 0.8478}
+   num_workers  load_only_s  train_samples_per_s
+0            0     3.345525          2938.488500
+1            1     7.390741          3032.810327
+2            2     8.279912          2757.841658
+3            4    12.291546          2254.084346
+4            8    25.183542          1434.159604
+batch32 {'epoch': 1, 'loss': 0.4357429387710311, 'val_acc': 0.8816}
+batch32 {'epoch': 2, 'loss': 0.30226493579691105, 'val_acc': 0.885}
+batch32 {'epoch': 3, 'loss': 0.263617229395563, 'val_acc': 0.9016}
+batch32 {'epoch': 4, 'loss': 0.24052014464465055, 'val_acc': 0.8992}
+batch32 {'epoch': 5, 'loss': 0.22114078785072674, 'val_acc': 0.9004}
+batch64 {'epoch': 1, 'loss': 0.4754280544866215, 'val_acc': 0.8738}
+batch64 {'epoch': 2, 'loss': 0.3241124504717914, 'val_acc': 0.8682}
+batch64 {'epoch': 3, 'loss': 0.2812281587557359, 'val_acc': 0.8924}
+batch64 {'epoch': 4, 'loss': 0.25750738843137566, 'val_acc': 0.8922}
+batch64 {'epoch': 5, 'loss': 0.2386137784611095, 'val_acc': 0.9044}
+batch128 {'epoch': 1, 'loss': 0.5294914484891025, 'val_acc': 0.8478}
+batch128 {'epoch': 2, 'loss': 0.3509747118169611, 'val_acc': 0.8706}
+batch128 {'epoch': 3, 'loss': 0.3049540081977844, 'val_acc': 0.8876}
+batch128 {'epoch': 4, 'loss': 0.2793675497748635, 'val_acc': 0.8852}
+batch128 {'epoch': 5, 'loss': 0.26251051669337533, 'val_acc': 0.8972}
+batch256 {'epoch': 1, 'loss': 0.6174919959545135, 'val_acc': 0.855}
+batch256 {'epoch': 2, 'loss': 0.381827284154025, 'val_acc': 0.87}
+batch256 {'epoch': 3, 'loss': 0.3384909235087308, 'val_acc': 0.869}
+batch256 {'epoch': 4, 'loss': 0.31139788841334254, 'val_acc': 0.8862}
+batch256 {'epoch': 5, 'loss': 0.2937105781208385, 'val_acc': 0.8926}
+batch512 {'epoch': 1, 'loss': 0.7538993153398688, 'val_acc': 0.8224}
+batch512 {'epoch': 2, 'loss': 0.42900243988904085, 'val_acc': 0.8556}
+batch512 {'epoch': 3, 'loss': 0.3801754479061473, 'val_acc': 0.8666}
+batch512 {'epoch': 4, 'loss': 0.3468043239463459, 'val_acc': 0.876}
+batch512 {'epoch': 5, 'loss': 0.3260473497087305, 'val_acc': 0.8816}
+adam_step {'epoch': 1, 'loss': 0.5294914484891025, 'val_acc': 0.8478}
+adam_step {'epoch': 2, 'loss': 0.3509747118169611, 'val_acc': 0.8706}
+adam_step {'epoch': 3, 'loss': 0.3049540081977844, 'val_acc': 0.8876}
+adam_step {'epoch': 4, 'loss': 0.2687605740243738, 'val_acc': 0.8966}
+adam_step {'epoch': 5, 'loss': 0.25993375345143405, 'val_acc': 0.8996}
+adam_step {'epoch': 6, 'loss': 0.25361026687405325, 'val_acc': 0.9012}
+adam_step {'epoch': 7, 'loss': 0.24125855978835714, 'val_acc': 0.9012}
+adam_step {'epoch': 8, 'loss': 0.23918058973659168, 'val_acc': 0.9042}
+adam_step {'epoch': 9, 'loss': 0.23678703211004085, 'val_acc': 0.9036}
+adam_step {'epoch': 10, 'loss': 0.23288976675163617, 'val_acc': 0.901}
+adam_cosine {'epoch': 1, 'loss': 0.5294914484891025, 'val_acc': 0.8478}
+adam_cosine {'epoch': 2, 'loss': 0.35091789493560793, 'val_acc': 0.8696}
+adam_cosine {'epoch': 3, 'loss': 0.3046988780628551, 'val_acc': 0.8876}
+adam_cosine {'epoch': 4, 'loss': 0.2786502704707059, 'val_acc': 0.8892}
+adam_cosine {'epoch': 5, 'loss': 0.261303696233576, 'val_acc': 0.898}
+adam_cosine {'epoch': 6, 'loss': 0.24543288743712685, 'val_acc': 0.9008}
+adam_cosine {'epoch': 7, 'loss': 0.2333733094475486, 'val_acc': 0.9034}
+adam_cosine {'epoch': 8, 'loss': 0.22551501547423275, 'val_acc': 0.9052}
+adam_cosine {'epoch': 9, 'loss': 0.21775079682090065, 'val_acc': 0.9088}
+adam_cosine {'epoch': 10, 'loss': 0.21384234317216005, 'val_acc': 0.9068}
+adam_plateau {'epoch': 1, 'loss': 0.5294914484891025, 'val_acc': 0.8478}
+adam_plateau {'epoch': 2, 'loss': 0.3509747118169611, 'val_acc': 0.8706}
+adam_plateau {'epoch': 3, 'loss': 0.3049540081977844, 'val_acc': 0.8876}
+adam_plateau {'epoch': 4, 'loss': 0.2793675497748635, 'val_acc': 0.8852}
+adam_plateau {'epoch': 5, 'loss': 0.26251051669337533, 'val_acc': 0.8972}
+adam_plateau {'epoch': 6, 'loss': 0.24664940196600826, 'val_acc': 0.9044}
+adam_plateau {'epoch': 7, 'loss': 0.23495830828493292, 'val_acc': 0.906}
+adam_plateau {'epoch': 8, 'loss': 0.22473436096148058, 'val_acc': 0.9032}
+adam_plateau {'epoch': 9, 'loss': 0.21726883390166543, 'val_acc': 0.9072}
+adam_plateau {'epoch': 10, 'loss': 0.20788131795362993, 'val_acc': 0.9018}
+sgd_step {'epoch': 1, 'loss': 0.5651594360524957, 'val_acc': 0.831}
+sgd_step {'epoch': 2, 'loss': 0.3627164398019964, 'val_acc': 0.8608}
+sgd_step {'epoch': 3, 'loss': 0.3170828941236843, 'val_acc': 0.8838}
+sgd_step {'epoch': 4, 'loss': 0.27821451677409087, 'val_acc': 0.8926}
+sgd_step {'epoch': 5, 'loss': 0.27032719364816493, 'val_acc': 0.8934}
+sgd_step {'epoch': 6, 'loss': 0.2631758182785728, 'val_acc': 0.8956}
+sgd_step {'epoch': 7, 'loss': 0.25177547961581836, 'val_acc': 0.8978}
+sgd_step {'epoch': 8, 'loss': 0.24978339495225385, 'val_acc': 0.899}
+sgd_step {'epoch': 9, 'loss': 0.24755081250884317, 'val_acc': 0.8982}
+sgd_step {'epoch': 10, 'loss': 0.24378030918728222, 'val_acc': 0.9}
+sgd_cosine {'epoch': 1, 'loss': 0.5651594360524957, 'val_acc': 0.831}
+sgd_cosine {'epoch': 2, 'loss': 0.3623298360000957, 'val_acc': 0.861}
+sgd_cosine {'epoch': 3, 'loss': 0.3164891496745023, 'val_acc': 0.8834}
+sgd_cosine {'epoch': 4, 'loss': 0.2905587534536015, 'val_acc': 0.882}
+sgd_cosine {'epoch': 5, 'loss': 0.2725851423892108, 'val_acc': 0.8928}
+sgd_cosine {'epoch': 6, 'loss': 0.2575957960713993, 'val_acc': 0.8998}
+sgd_cosine {'epoch': 7, 'loss': 0.24531731558496303, 'val_acc': 0.898}
+sgd_cosine {'epoch': 8, 'loss': 0.23762357316017152, 'val_acc': 0.9018}
+sgd_cosine {'epoch': 9, 'loss': 0.22974019663117148, 'val_acc': 0.9044}
+sgd_cosine {'epoch': 10, 'loss': 0.22588152705972844, 'val_acc': 0.9052}
+sgd_plateau {'epoch': 1, 'loss': 0.5651594360524957, 'val_acc': 0.831}
+sgd_plateau {'epoch': 2, 'loss': 0.3627164398019964, 'val_acc': 0.8608}
+sgd_plateau {'epoch': 3, 'loss': 0.3170828941236843, 'val_acc': 0.8838}
+sgd_plateau {'epoch': 4, 'loss': 0.29281200503436, 'val_acc': 0.8792}
+sgd_plateau {'epoch': 5, 'loss': 0.27546804883263326, 'val_acc': 0.8976}
+sgd_plateau {'epoch': 6, 'loss': 0.259698321203752, 'val_acc': 0.8936}
+sgd_plateau {'epoch': 7, 'loss': 0.2477362489158457, 'val_acc': 0.8988}
+sgd_plateau {'epoch': 8, 'loss': 0.2379897562200373, 'val_acc': 0.8976}
+sgd_plateau {'epoch': 9, 'loss': 0.23128144474896517, 'val_acc': 0.9006}
+sgd_plateau {'epoch': 10, 'loss': 0.22303451544154773, 'val_acc': 0.9008}
+batch256 {'epoch': 1, 'loss': 0.6174919959545135, 'val_acc': 0.855}
+batch256 {'epoch': 2, 'loss': 0.381827284154025, 'val_acc': 0.87}
+batch256 {'epoch': 3, 'loss': 0.3384909235087308, 'val_acc': 0.869}
+batch256 {'epoch': 4, 'loss': 0.31139788841334254, 'val_acc': 0.8862}
+batch256 {'epoch': 5, 'loss': 0.2937105781208385, 'val_acc': 0.8926}
+batch64x4 {'epoch': 1, 'loss': 0.6174650050575083, 'val_acc': 0.8542}
+batch64x4 {'epoch': 2, 'loss': 0.3817621090173721, 'val_acc': 0.8686}
+batch64x4 {'epoch': 3, 'loss': 0.33846302287145097, 'val_acc': 0.8686}
+batch64x4 {'epoch': 4, 'loss': 0.311537217725407, 'val_acc': 0.8862}
+batch64x4 {'epoch': 5, 'loss': 0.2935857192212885, 'val_acc': 0.8916}
+full {'epoch': 1, 'loss': 0.5294914484891025, 'val_acc': 0.8478}
+full {'epoch': 2, 'loss': 0.3509747118169611, 'val_acc': 0.8706}
+full {'epoch': 3, 'loss': 0.3049540081977844, 'val_acc': 0.8876}
+full {'epoch': 4, 'loss': 0.2793675497748635, 'val_acc': 0.8852}
+full {'epoch': 5, 'loss': 0.26251051669337533, 'val_acc': 0.8972}
+stopped_at_3 {'epoch': 1, 'loss': 0.5294914484891025, 'val_acc': 0.8478}
+stopped_at_3 {'epoch': 2, 'loss': 0.3509747118169611, 'val_acc': 0.8706}
+stopped_at_3 {'epoch': 3, 'loss': 0.3049540081977844, 'val_acc': 0.8876}
+resumed {'epoch': 4, 'loss': 0.2793675497748635, 'val_acc': 0.8852}
+resumed {'epoch': 5, 'loss': 0.26251051669337533, 'val_acc': 0.8972}
+LAB6 DONE

@@ -1,0 +1,11 @@
+seed: 42
+model: cnn
+batch_size: 128
+epochs: 5
+lr: 0.001
+optimizer: adam
+scheduler: none
+num_workers: 0
+accum_steps: 1
+checkpoint: lab06/results/checkpoint.pt
+experiment: lab06
