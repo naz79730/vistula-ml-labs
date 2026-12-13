@@ -58,7 +58,7 @@ def train_mine():
     w2 = [Value(random.uniform(-1, 1)) for _ in range(8)]
     b2 = Value(0.0)
     params = [w for row in w1 for w in row] + b1 + w2 + [b2]
-    Xb, yb = X[:200], y[:200]
+    Xb, yb = X, y
     for epoch in range(EPOCHS):
         loss = Value(0.0)
         correct = 0
@@ -86,8 +86,8 @@ def train_torch():
     torch.manual_seed(42)
     model = nn.Sequential(nn.Linear(2, 8), nn.ReLU(), nn.Linear(8, 1), nn.Sigmoid())
     opt = torch.optim.SGD(model.parameters(), lr=LR)
-    Xt = torch.tensor(X[:200])
-    yt = torch.tensor(y[:200], dtype=torch.float64).unsqueeze(1)
+    Xt = torch.tensor(X)
+    yt = torch.tensor(y, dtype=torch.float64).unsqueeze(1)
     for epoch in range(EPOCHS):
         opt.zero_grad()
         p = model(Xt)

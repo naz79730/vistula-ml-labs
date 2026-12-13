@@ -9,10 +9,11 @@ Symmetric quantization by hand on the second conv weight. Dynamic and static qua
 ## Results
 Manual quantization error:
 
-bits,per_tensor_mse,per_channel_mse  
-8,1.026e-06,3.530e-07  
-4,3.426e-04,1.150e-04  
-2,4.644e-03,3.541e-03  
+| bits | per_tensor_mse | per_channel_mse |
+|---|---|---|
+| 8 | 1.026e-06 | 3.530e-07 |
+| 4 | 3.426e-04 | 1.150e-04 |
+| 2 | 4.644e-03 | 3.541e-03 |
 
 | variant | accuracy | size_kb | latency_ms | backend |
 |---|---|---|---|---|
