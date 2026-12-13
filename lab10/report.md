@@ -15,7 +15,16 @@ Serve the model with an API, test it, load test it and monitor it.
 **Tests:** preprocessing unit tests, API tests with TestClient, drift tests and a regression test on the first 1000 test images (threshold 0.8987 - 0.02 = 0.8787).
 
 ## Results
-16 tests passed locally. CI workflow is in .github/workflows/ci.yml.
+16 tests passed locally and in GitHub Actions (.github/workflows/ci.yml, runs on every push).
+
+| run | threshold | result | link |
+|---|---|---|---|
+| passing | 0.8787 | 16 passed | https://github.com/naz79730/vistula-ml-labs/actions/runs/49102184111 |
+| deliberately failing | 0.99 | 1 failed, 15 passed (accuracy 0.895 < 0.99) | https://github.com/naz79730/vistula-ml-labs/actions/runs/49102370655 |
+
+The failing run was started by hand with the threshold input of the workflow. An earlier run also failed, but by accident: Python 3.11.8 is not available on the newest Ubuntu image, so I pinned ubuntu-22.04.
+
+The regression test gives 0.895 on the first 1000 test images, the 0.8987 from Lab 8 is on all 10000.
 
 Load test with Locust, 30 s for each level, one uvicorn worker, client and server on the same M1 laptop, 0 failed requests (times in ms):
 
