@@ -23,6 +23,9 @@ CNN with 3 conv blocks (32, 64, 128 channels) and one hidden linear layer, 1.14M
 
 ![confusion](results/confusion.png)
 
+## Note on this result
+This is the result with one data set, the CareScan export from my proposal: test macro-F1 0.654, below the target of 0.85. The export turned out to have only 145 original images, which I think is the main limit. My next step is to add more care symbol data sets to the training data and train again. The test set stays the same, so the two results can be compared. This result is kept here as the baseline.
+
 ## What went wrong first
 My first run had test macro-F1 0.32. There were two reasons:
 1. 654 annotations had a box over the whole image, so many training crops had a wrong label.
