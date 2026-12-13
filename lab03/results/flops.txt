@@ -1,0 +1,9 @@
+hand: Linear 784->256 = 401408
+hand: Conv2d 1->16, 28x28, k=3 = 225792
+hand: Attention QKV projections (seq 16, d 64) = 393216
+hand: Attention scores = 32768
+hand: Attention scores x values = 32768
+hand: Attention output projection = 131072
+thop (x2): linear = 401408
+thop (x2): conv = 225792
+thop (x2): attention block = 0
