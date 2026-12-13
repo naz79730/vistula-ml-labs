@@ -1,0 +1,1 @@
+health {'status': 'ok'}; 100 test crops through the API: 82 correct; wrong shape -> 400

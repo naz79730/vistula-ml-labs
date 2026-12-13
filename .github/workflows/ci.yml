@@ -1,0 +1,22 @@
+name: tests
+on:
+  push:
+  workflow_dispatch:
+    inputs:
+      threshold:
+        description: "accuracy threshold for the regression test"
+        required: false
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11.8"
+      - name: install dependencies
+        run: pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+      - name: run tests
+        env:
+          ACC_THRESHOLD: ${{ inputs.threshold || '0.8787' }}
+        run: pytest lab10/tests -v

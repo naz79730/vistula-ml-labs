@@ -5,3 +5,4 @@ __pycache__/
 *.joblib
 *.onnx
 mlruns/
+!lab10/model/model.onnx
