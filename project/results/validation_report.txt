@@ -1,0 +1,7 @@
+photos: 3251
+original photo groups: 145
+crops used: 23047
+crops in left out classes: 519
+boxes smaller than 8 px: 0
+broken boxes covering the whole image: 654
+groups shared between splits: 0

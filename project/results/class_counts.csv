@@ -1,0 +1,16 @@
+label,train,val,test
+wash_30,1108,236,174
+wash_40,1191,182,268
+wash_50_plus,680,199,405
+machine_wash,350,232,92
+hand_wash,523,120,38
+do_not_wash,404,138,182
+bleach_ok,428,138,71
+do_not_bleach,2127,441,405
+tumble_dry,961,282,182
+do_not_tumble_dry,1439,274,324
+natural_dry,731,284,192
+iron_ok,1966,368,324
+do_not_iron,903,234,228
+dry_clean,1359,637,184
+do_not_dry_clean,1395,322,326
