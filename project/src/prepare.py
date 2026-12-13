@@ -1,5 +1,7 @@
 # cut every symbol out of the photos and split by original photo
 # run from repo root, needs the Roboflow COCO export unzipped in data/carescan
+import os
+import glob
 import json
 import hashlib
 import random
@@ -110,6 +112,8 @@ arrays = {}
 for s in data:
     arrays["x_" + s] = np.stack(data[s][0])
     arrays["y_" + s] = np.array(data[s][1])
+held = [p for (p, _), k in zip(photos, keys) if split_of[k] != "train"]
+json.dump(held, open(R + "held_out_photos.json", "w"), indent=1)
 np.savez_compressed("data/carescan.npz", classes=np.array(classes), **arrays)
 
 counts = pd.crosstab(table.label, table.split)[["train", "val", "test"]].loc[classes]
@@ -125,7 +129,9 @@ for k, (ax, i) in enumerate(zip(axes.flat, pick)):
     ax.set_title(f"{k + 1}. {classes[all_y[i]]}", fontsize=9)
     ax.axis("off")
 plt.tight_layout()
-plt.savefig(R + "label_check.png", dpi=80)
+if not os.path.exists(R + "label_check.png"):
+    # keep the sheet that was already checked by hand
+    plt.savefig(R + "label_check.png", dpi=80)
 
 report = [f"photos: {len(photos)}", f"original photo groups: {n}", f"crops used: {len(table)}",
           f"crops in left out classes: {skipped_class}", f"boxes smaller than 8 px: {skipped_small}",

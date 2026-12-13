@@ -1,0 +1,9 @@
+name,seed,best_val_f1
+carescan_only,42,0.760
+carescan_only,1,0.766
+extra_without_washing,42,0.803
+extra_without_washing,1,0.705
+extra_all,42,0.789
+extra_all,1,0.821
+extra_without_washing_weighted,42,0.796
+extra_without_washing_weighted,1,0.755

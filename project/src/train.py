@@ -31,6 +31,12 @@ def to_tensor(x):
 Xtr, Xva, Xte = to_tensor(d["x_train"]), to_tensor(d["x_val"]), to_tensor(d["x_test"])
 ytr, yva, yte = [torch.from_numpy(d["y_" + s]).long() for s in ["train", "val", "test"]]
 
+# extra data sets (prepare_extra.py) are added to the training set only
+e = np.load("data/extra.npz")
+Xtr = torch.cat([Xtr, to_tensor(e["x"])])
+ytr = torch.cat([ytr, torch.from_numpy(e["y"]).long()])
+print("training crops:", len(Xtr))
+
 
 def block(a, b):
     return nn.Sequential(nn.Conv2d(a, b, 3, padding=1), nn.BatchNorm2d(b), nn.ReLU(), nn.MaxPool2d(2))
