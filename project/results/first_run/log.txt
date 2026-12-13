@@ -1,0 +1,44 @@
+epoch 1 loss 2.6934 val macro f1 0.0888
+epoch 2 loss 2.1934 val macro f1 0.2168
+epoch 3 loss 1.9444 val macro f1 0.3248
+epoch 4 loss 1.8444 val macro f1 0.2547
+epoch 5 loss 1.7580 val macro f1 0.2930
+epoch 6 loss 1.7366 val macro f1 0.3082
+epoch 7 loss 1.6889 val macro f1 0.2913
+epoch 8 loss 1.6626 val macro f1 0.2978
+epoch 9 loss 1.6486 val macro f1 0.2963
+epoch 10 loss 1.6336 val macro f1 0.3742
+epoch 11 loss 1.6122 val macro f1 0.3931
+epoch 12 loss 1.5907 val macro f1 0.3998
+epoch 13 loss 1.5874 val macro f1 0.4267
+epoch 14 loss 1.5608 val macro f1 0.3970
+epoch 15 loss 1.5596 val macro f1 0.3941
+epoch 16 loss 1.5497 val macro f1 0.4165
+epoch 17 loss 1.5345 val macro f1 0.4125
+epoch 18 loss 1.5348 val macro f1 0.4132
+epoch 19 loss 1.5381 val macro f1 0.4030
+epoch 20 loss 1.5364 val macro f1 0.4126
+                   precision    recall  f1-score   support
+
+          wash_30      0.210     0.500     0.296       174
+          wash_40      0.246     0.243     0.245       280
+     wash_50_plus      0.680     0.042     0.079       408
+     machine_wash      0.000     0.000     0.000       102
+        hand_wash      0.000     0.000     0.000        38
+      do_not_wash      0.000     0.000     0.000       182
+        bleach_ok      0.000     0.000     0.000        80
+    do_not_bleach      0.546     0.939     0.691       411
+       tumble_dry      0.833     0.027     0.052       188
+do_not_tumble_dry      0.500     0.480     0.490       333
+      natural_dry      0.348     0.395     0.370       195
+          iron_ok      0.634     0.926     0.753       339
+      do_not_iron      0.921     0.461     0.614       228
+        dry_clean      0.348     0.909     0.503       187
+ do_not_dry_clean      0.608     0.749     0.671       335
+
+         accuracy                          0.471      3480
+        macro avg      0.392     0.378     0.317      3480
+     weighted avg      0.486     0.471     0.401      3480
+
+{'test_macro_f1': 0.3175, 'test_accuracy': 0.4713, 'best_val_macro_f1': 0.4267, 'do_not_read_as_allowed': 116, 'do_not_test_samples': 1489, 'parameters': 1143759, 'size_mb': 4.58, 'latency_ms_median': 1.536, 'epochs': 20, 'seed': 42}
+

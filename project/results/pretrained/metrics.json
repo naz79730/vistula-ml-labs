@@ -1,0 +1,13 @@
+{
+  "test_macro_f1": 0.813,
+  "test_accuracy": 0.8295,
+  "best_val_macro_f1": 0.892,
+  "do_not_read_as_allowed": 46,
+  "do_not_test_samples": 1465,
+  "parameters": 935663,
+  "size_mb": 3.79,
+  "latency_ms_median": 32.767,
+  "input_size": 96,
+  "epochs": 15,
+  "seed": 42
+}
