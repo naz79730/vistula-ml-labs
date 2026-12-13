@@ -1,0 +1,87 @@
+epoch 1
+epoch 2
+epoch 3
+epoch 4
+epoch 5
+epoch 1
+epoch 2
+epoch 3
+{'type': 'global', 'sparsity': 0, 'accuracy': 0.9225000143051147, 'latency_ms': 0.27537508867681026, 'dense_kb': 4009.9375, 'sparse_kb': 20325.861328125}
+epoch 1
+epoch 2
+epoch 3
+{'type': 'global', 'sparsity': 0.25, 'accuracy': 0.9248999953269958, 'latency_ms': 0.21279207430779934, 'dense_kb': 4009.9375, 'sparse_kb': 15294.361328125}
+epoch 1
+epoch 2
+epoch 3
+{'type': 'global', 'sparsity': 0.5, 'accuracy': 0.9225000143051147, 'latency_ms': 0.22245850414037704, 'dense_kb': 4009.9375, 'sparse_kb': 10261.548828125}
+epoch 1
+epoch 2
+epoch 3
+{'type': 'global', 'sparsity': 0.75, 'accuracy': 0.9226999878883362, 'latency_ms': 0.3111459081992507, 'dense_kb': 4009.9375, 'sparse_kb': 5207.923828125}
+epoch 1
+epoch 2
+epoch 3
+{'type': 'global', 'sparsity': 0.9, 'accuracy': 0.9236999750137329, 'latency_ms': 0.18858350813388824, 'dense_kb': 4009.9375, 'sparse_kb': 2131.798828125}
+epoch 1
+epoch 2
+epoch 3
+{'type': 'global', 'sparsity': 0.95, 'accuracy': 0.9186000227928162, 'latency_ms': 0.37487491499632597, 'dense_kb': 4009.9375, 'sparse_kb': 1090.298828125}
+epoch 1
+epoch 2
+epoch 3
+{'type': 'per_layer', 'sparsity': 0, 'accuracy': 0.9225000143051147, 'latency_ms': 0.3088120138272643, 'dense_kb': 4009.9375, 'sparse_kb': 20325.861328125}
+epoch 1
+epoch 2
+epoch 3
+{'type': 'per_layer', 'sparsity': 0.25, 'accuracy': 0.9243999719619751, 'latency_ms': 0.39639556780457497, 'dense_kb': 4009.9375, 'sparse_kb': 15245.673828125}
+epoch 1
+epoch 2
+epoch 3
+{'type': 'per_layer', 'sparsity': 0.5, 'accuracy': 0.9247000217437744, 'latency_ms': 0.19106257241219282, 'dense_kb': 4009.9375, 'sparse_kb': 10165.548828125}
+epoch 1
+epoch 2
+epoch 3
+{'type': 'per_layer', 'sparsity': 0.75, 'accuracy': 0.9162999987602234, 'latency_ms': 0.2906461013481021, 'dense_kb': 4009.9375, 'sparse_kb': 5085.361328125}
+epoch 1
+epoch 2
+epoch 3
+{'type': 'per_layer', 'sparsity': 0.9, 'accuracy': 0.9017000198364258, 'latency_ms': 0.3051875391975045, 'dense_kb': 4009.9375, 'sparse_kb': 2037.361328125}
+epoch 1
+epoch 2
+epoch 3
+{'type': 'per_layer', 'sparsity': 0.95, 'accuracy': 0.8707000017166138, 'latency_ms': 0.43999997433274984, 'dense_kb': 4009.9375, 'sparse_kb': 1021.298828125}
+epoch 1
+epoch 2
+epoch 3
+{'type': 'structured', 'sparsity': 0.1, 'accuracy': 0.9233999848365784, 'latency_ms': 0.2920205006375909, 'dense_kb': 3629.5625, 'sparse_kb': None}
+epoch 1
+epoch 2
+epoch 3
+{'type': 'structured', 'sparsity': 0.25, 'accuracy': 0.9222000241279602, 'latency_ms': 0.18135446589440107, 'dense_kb': 2998.125, 'sparse_kb': None}
+epoch 1
+epoch 2
+epoch 3
+{'type': 'structured', 'sparsity': 0.5, 'accuracy': 0.9205999970436096, 'latency_ms': 0.18566602375358343, 'dense_kb': 1995.1875, 'sparse_kb': None}
+epoch 1
+epoch 2
+epoch 3
+epoch 4
+epoch 5
+epoch 1
+epoch 2
+epoch 3
+epoch 4
+epoch 5
+[codecarbon INFO @ 02:12:04] offline tracker init
+                             0          1              2                  3
+model                 baseline  pruned_90  student_plain  student_distilled
+accuracy                0.9144     0.9237         0.8956             0.8987
+params                 1025866    1025866          97706              97706
+nonzero_params         1025866     102970          97706              97706
+size_kb              4009.9375  4009.9375        384.375            384.375
+latency_ms            0.195062     0.1925       0.116833           0.105062
+macs                   4845184    4845184         687584             687584
+train_images             60000      60000          60000              60000
+energy_mj_per_image   0.668295   0.668851       0.253204           0.252683
+LAB7 DONE
