@@ -1,0 +1,4 @@
+bits,per_tensor_mse,per_channel_mse
+8,1.026e-06,3.530e-07
+4,3.426e-04,1.150e-04
+2,4.644e-03,3.541e-03

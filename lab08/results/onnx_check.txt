@@ -1,0 +1,2 @@
+baseline: max diff torch vs onnx 7.63e-06, onnxruntime latency 0.0771 ms, torch latency 0.2056 ms
+distilled: max diff torch vs onnx 6.68e-06, onnxruntime latency 0.0285 ms, torch latency 0.1497 ms
