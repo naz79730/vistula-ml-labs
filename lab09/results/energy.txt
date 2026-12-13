@@ -1,0 +1,2 @@
+training 1 epoch: 18.75 s, energy 4.167e-05 kWh, CO2 2.638e-05 kg (per run)
+inference: 3.51 s, energy 3.904e-10 kWh, CO2 2.472e-10 kg (per run)

@@ -1,0 +1,10 @@
+before:
+Sun Dec 13 09:47:31 CET 2026
+Now drawing from 'AC Power'
+ -InternalBattery-0 (id=24117347)	38%; charging; 2:04 remaining present: true
+ 9:47  up 26 days, 18:05, 2 users, load averages: 3.76 15.16 11.23
+after:
+Sun Dec 13 09:48:08 CET 2026
+Now drawing from 'AC Power'
+ -InternalBattery-0 (id=24117347)	38%; charging; 2:04 remaining present: true
+ 9:48  up 26 days, 18:06, 2 users, load averages: 4.45 14.08 10.99
